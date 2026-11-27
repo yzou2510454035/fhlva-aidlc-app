@@ -45,13 +45,12 @@ spec:
     # --- Image tags: this is what a release changes ---
     auth-service:
       image:
-        tag: latest
-      canary:
-        enabled: true
         tag: v4
+      canary:
+        enabled: false
+        tag: ""
         replicas: 1
-        env:
-          FEATURE_STRONG_PASSWORD_HASH: "true"
+        env: {}
     beer-tracking-service:
       image:
         tag: latest
