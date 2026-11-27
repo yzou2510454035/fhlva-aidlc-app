@@ -1,5 +1,5 @@
 {
-  "_comment": "Your group's SLOs as k6 thresholds. Placeholder values: replace them with your own. errorRate is a fraction (0.01 = 1 %); p95/p99 are milliseconds. Step names are the 'name' tags in script.js.",
+  "_comment": "Auth-service SLOs. Setup traffic is excluded. Throughput is the share of scheduled auth arrivals that receive an HTTP response.",
   "errorRate": 0.01,
   "steps": {
     "statistics_me": { "p95": 1000 },
@@ -8,5 +8,21 @@
     "tracking_list": { "p95": 1000 },
     "tracking_create": { "p95": 1000 },
     "notifications_list": { "p95": 1000 }
+  },
+  "auth": {
+    "performance": {
+      "responseTimeMs": 200,
+      "objective": 0.9995,
+      "warning": 0.9999
+    },
+    "availability": {
+      "objective": 0.9995,
+      "maxErrorRate": 0.0005,
+      "warning": 0.9999
+    },
+    "throughput": {
+      "objective": 0.99,
+      "warning": 0.995
+    }
   }
 }
