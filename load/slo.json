@@ -2,6 +2,7 @@
   "_comment": "Auth-service SLOs. Setup traffic is excluded. Throughput is the share of scheduled auth arrivals that receive an HTTP response.",
   "errorRate": 0.01,
   "steps": {
+    "setup_login": { "p95": 200 },
     "statistics_me": { "p95": 1000 },
     "statistics_trend": { "p95": 1000 },
     "statistics_global": { "p95": 1000 },
