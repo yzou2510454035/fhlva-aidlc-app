@@ -54,13 +54,13 @@ spec:
         tag: latest
     statistics-service:
       image:
-        tag: latest
+        tag: v2
       # --- Canary: start = enabled true + tag; promote = image.tag <- canary.tag, enabled false;
       # abort = enabled false (or revert the PR). Traffic share ~ canary.replicas : replicaCount.
       # The same block works for every service chart.
       canary:
-        enabled: true
-        tag: v2
+        enabled: false
+        tag: ""
         replicas: 1
         env: {}
     frontend:
